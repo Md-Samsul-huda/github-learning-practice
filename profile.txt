@@ -1,0 +1,5 @@
+My Profile
+
+Name: Samsul
+Learning: Git and GitHub
+Goal: Become confident in version control.
