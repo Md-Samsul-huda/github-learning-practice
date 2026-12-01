@@ -20,3 +20,13 @@ I am learning Git and GitHub using VS Code.
 - GitHub
 - Version control
 - Repository management
+
+- // Here is the changes in the repository for git pull
+  ## My GitHub Learning Journey
+
+I have successfully learned:
+- Creating repositories
+- Tracking files
+- Making commits
+- Pushing changes
+- Pulling changes
