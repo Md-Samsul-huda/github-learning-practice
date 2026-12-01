@@ -14,8 +14,7 @@ I am learning Git and GitHub using VS Code.
 - Branching and merging
 
 // There starts the changes
-## What I am learning Github
-
+## What I am learning about Git and GitHub
 
 - Git basics
 - GitHub
