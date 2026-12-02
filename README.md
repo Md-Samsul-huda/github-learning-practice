@@ -30,3 +30,8 @@ I have successfully learned:
 - Making commits
 - Pushing changes
 - Pulling changes
+
+
+## Pull Request Practice
+
+I am practicing creating, reviewing, and merging Pull Requests using GitHub.
