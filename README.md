@@ -35,3 +35,6 @@ I have successfully learned:
 ## Pull Request Practice
 
 I am practicing creating, reviewing, and merging Pull Requests using GitHub.
+## Bug Fix Practice
+
+Reviewed the README documentation and practiced tracking bugs using GitHub Issues.
