@@ -38,3 +38,22 @@ I am practicing creating, reviewing, and merging Pull Requests using GitHub.
 ## Bug Fix Practice
 
 Reviewed the README documentation and practiced tracking bugs using GitHub Issues.
+
+Git basics
+
+
+
+Branching and merging
+
+
+
+Merge conflicts
+
+
+
+Pull Requests
+
+
+
+GitHub Issues and Projects
+
