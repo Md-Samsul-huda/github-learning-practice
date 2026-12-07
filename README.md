@@ -57,3 +57,6 @@ Pull Requests
 
 GitHub Issues and Projects
 
+## Git Reset and Revert Practice
+
+I am learning how to undo changes safely using Git.
