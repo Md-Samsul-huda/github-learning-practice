@@ -66,3 +66,7 @@ I am learning how to undo changes safely using Git.
 I am learning how to select and apply specific commits using Git Cherry-Pick.
 
 
+## Main Branch Update
+
+This commit will be used to practice Git Rebase.
+
