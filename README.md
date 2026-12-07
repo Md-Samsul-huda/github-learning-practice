@@ -60,3 +60,9 @@ GitHub Issues and Projects
 ## Git Reset and Revert Practice
 
 I am learning how to undo changes safely using Git.
+
+## Cherry-Pick Practice
+
+I am learning how to select and apply specific commits using Git Cherry-Pick.
+
+
