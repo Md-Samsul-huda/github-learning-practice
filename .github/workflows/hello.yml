@@ -11,5 +11,13 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
       - name: Print success message
         run: echo "Hello! My first GitHub Actions workflow is running."
+
+      - name: Check README file
+        run: |
+          test -f README.md
+          echo "README file exists!"
