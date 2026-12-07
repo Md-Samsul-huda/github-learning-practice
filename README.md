@@ -73,3 +73,6 @@ This commit will be used to practice Git Rebase.
 
 I am learning how Git Rebase reorganizes commit history.
 
+## GitHub Actions PR Trigger Test
+
+Testing automatic workflow execution when a pull request is opened.
